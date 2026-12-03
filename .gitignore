@@ -1,0 +1,5 @@
+# Los logs tienen nombres de archivos personales: nunca se suben
+logs/
+*.log
+*.csv
+estado.json
